@@ -1,4 +1,4 @@
-
+console.log('checking')
 //   // Access global ROUTES safely
 //   const routes = window.ROUTES;
 
@@ -760,3 +760,4 @@ function init() {
 
 
 document.addEventListener("DOMContentLoaded", XMini.init);
+
